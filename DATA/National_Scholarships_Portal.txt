@@ -1,0 +1,29 @@
+National Scholarships Portal 
+National Scholarships Portal is one-stop solution through which various services starting from student application, application receipt, processing, sanction and disbursal of various scholarships to Students are enabled. National Scholarships Portal is taken as Mission Mode Project under National e-Governance Plan (NeGP)
+Vision
+National Scholarships Portal is one-stop solution through which various services starting from student application, application receipt, processing, sanction and disbursal of various scholarships to Students are enabled.
+This initiative aims at providing a Simplified, Mission-oriented, Accountable, Responsive & Transparent 'SMART' System for faster & effective disposal of Scholarships applications and delivery of funds directly into beneficiaries account without any leakages.
+Mission
+The Mission Mode Project (MMP) of National Scholarships Portal under the National e-Governance Plan aims at providing common electronic portal for implementing various Scholarships schemes launched by Union Government, State Government and Union Territories across the country.
+Objectives
+•	Ensure timely disbursement of Scholarships to students
+•	Provide a common portal for various Scholarships schemes of Central and State Governments
+•	Create a transparent database of scholars
+•	Avoid duplication in processing
+•	Harmonisation of different Scholarships schemes & norms
+•	Application of Direct Benefit Transfer
+Benefits
+  Simplified process for the students:
+1: All scholarships information available under one umbrella.
+2: Single integrated application for all scholarships
+  Improved transparency :
+1: System suggests the schemes for which a student is eligible.
+2: Duplicates can be reduced to the maximum extent
+  Helps in standardisation :
+1: Master data for Institutions and courses at all India level .
+2: cholarships processing
+  Serves as a decision support system (DSS) for Ministries and departments as up-to date information will be available on demand.
+  Comprehensive MIS System to facilitate monitoring every stage of Scholarships distribution i.e. from student registration to delivery of funds
+
+FAQ – 
+Application Form 1. How do I login to National Scholarship Portal? 1. Access National Scholarship Portal (NSP) using the provided link: NSP: National Scholarship Portal 2. Select the “Students” option. 3. Then click on “Login” provided under “Apply For Scholarship”. 4. Students can log in using any of the following methods: • Login with Aadhaar • Login with APAAR • Login with OTR 2. How do I apply for a Scholarship? To apply for a Fresh Application, follow the steps below: 1. Browse the NSP Application Portal URL - NSP Portal and log in using your credentials. 2. Navigate to the Basic Information section. 3. Provide the details required in : o General Information o Academic Details o Application Specific Details 4. After submitting the Basic Information go to the Apply Fresh menu. Carefully read the guidelines and accept the terms by clicking on the checkboxes and click on continue. 5. Select the Scholarship category from the dropdown menu: o Scholarship o Incentive 6. Click on the Apply button to generate Application ID. You’ll be redirected to My Applications page having the details of the Application ID generated. 7. Click on Proceed button provided against the Application ID in My Applications 8. Click on Fill/Edit Application Form. 9. The list of available schemes will be displayed based on the information provided. 10. Select the desired scheme from the list, upload required documents and click on Final Submit. 3. Can I apply for multiple scholarships? From Academic Year (AY) 2026–27 onwards, students may apply for more than one scholarship scheme on NSP, subject to the following conditions: • Only one Merit-based Scheme can be applied for in an Academic Year(Including Fresh and Renewal). • More than one Welfare-based Scheme may be applied for, if eligible. The classification of schemes as Merit-based and Welfare-based is available under the Schemes on NSP option on the Scholarship Portal homepage. To apply for a new scholarship, generate a new Application ID using Apply Fresh menu and follow the steps mentioned in “How do I Apply for Fresh Application” section from Step no. 4. 4. How can I withdraw my application? Follow the below steps to withdraw the application: 1. Navigate to the My Applications section. 2. Select the application that you want to withdraw by clicking on Proceed button. 3. From the Menu, select the Withdraw Application option. 4. Select the appropriate Withdrawal Remark from dropdown list. 5. Click on the Withdraw button. 6. An OTP will be sent to the registered mobile number. 7. Enter the OTP and confirm the action. Upon successful OTP verification, the application will be withdrawn successfully. 5. When can I withdraw my application? You can withdraw your application at any time during the application process. Please note that you will be able to withdraw your application untill – a. If the application is not processed for Payment. b. If Scheme’s L2 verification dates are not closed. 6. Can I revoke my application again after withdrawing? Fresh Application cannot be revoked once withdrawn. You can revoke your Renewal application again after withdrawing. To do so, go to My Applications page and click on the Proceed button then select ‘Revoke Application’ form the menu. Please note that you cannot revoke your scholarship application if you fail the following conditions: a. You already have an active merit based scholarship application and want to revoke another merit based scholarship application. b. If the application submission date is closed. c. If the domicile state of the withdrawn application is different from your current active application (if any).
